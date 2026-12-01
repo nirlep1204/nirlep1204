@@ -7,14 +7,13 @@ I enjoy learning how algorithms actually work under the hood — whether that's 
 
 ### 🌱 What I'm Working On
 - Building [**mymllib**](https://github.com/nirlep1204/mymllib) — a machine learning library from scratch in Python & NumPy (neural nets, classic ML algorithms, and interactive built-in help)
-- Contributing bug fixes, numerical-precision improvements, and tests to open-source Python & PyTorch projects
+- Contributing bug fixes, precision improvements, and regression tests to open-source Python & ML projects
 - Learning solid software engineering habits: unit testing (`pytest`), clean typing, and CI workflows
 
 ---
 
 ### 🛠️ Open Source Contributions
 - [**roboflow/supervision#3098**](https://github.com/roboflow/supervision/pull/3098) *(Merged)* — Fixed Gaussian Soft-NMS so candidate selection re-picks the highest current decayed score at each step instead of using initial scores
-- [**kornia/kornia#6972**](https://github.com/kornia/kornia/pull/6972) — Fixed `SOLD2` `float16` precision failure by keeping `HourglassNet` `fc` BatchNorm running statistics in `float32` while preserving half-precision weights and tracing
 
 ---
 
@@ -28,4 +27,4 @@ I enjoy learning how algorithms actually work under the hood — whether that's 
 ---
 
 ### 💬 Always Happy to Connect
-I'm early in my journey and always open to feedback, learning from maintainers, and collaborating on Python / ML / CV projects!
+I'm early in my journey and always open to feedback, learning from maintainers, and collaborating on Python / ML / LLM projects!
