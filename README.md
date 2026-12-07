@@ -15,7 +15,7 @@ I enjoy learning how algorithms actually work under the hood — whether that's 
 ### 🛠️ Open Source Contributions
 - [**BaaRai/ARTEX#820**](https://github.com/BaaRai/ARTEX/pull/820) *(Merged)* — Updated Docker update flow to recreate `artex-runner` alongside `artex`
 - [**BaaRai/ARTEX#536**](https://github.com/BaaRai/ARTEX/pull/536) *(Merged)* — Migrated `log.Printf` to structured `log/slog` logging in Go server management and control
-- [**roboflow/supervision#3098**](https://github.com/roboflow/supervision/pull/3098) *(Merged)* — Fixed Gaussian Soft-NMS so candidate selection re-picks the highest current decayed score at each step instead of using initial scores
+- [**roboflow/supervision#3098**](https://github.com/roboflow/supervision/pull/3098) *(Merged, shipped in [v0.33.0](https://github.com/roboflow/supervision/releases/tag/0.33.0))* — Fixed Gaussian Soft-NMS so candidate selection re-picks the highest current decayed score at each step instead of using initial scores
 
 ---
 
