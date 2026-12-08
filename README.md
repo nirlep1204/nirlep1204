@@ -4,11 +4,14 @@
 
 **Machine Learning Systems · Computer Vision · Open-Source Engineering**
 
-[![GitHub](https://img.shields.io/badge/GitHub-@nirlep1204-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nirlep1204)
-![Location](https://img.shields.io/badge/India-0F172A?style=flat-square&logoColor=white)
-![Merged OSS PRs](https://img.shields.io/badge/Merged%20Upstream%20PRs-4-2EA44F?style=flat-square&logo=git&logoColor=white)
+[![GitHub](https://img.shields.io/badge/GitHub-@nirlep1204-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nirlep1204)
+![Location](https://img.shields.io/badge/India-0F172A?style=for-the-badge)
+![Merged Upstream PRs](https://img.shields.io/badge/Merged%20Upstream%20PRs-4-2EA44F?style=for-the-badge&logo=git&logoColor=white)
+![Profile Views](https://komarev.com/ghpvc/?username=nirlep1204&label=Profile%20Views&color=0e75b6&style=for-the-badge)
 
 </div>
+
+<br/>
 
 Computer Science engineer focused on **computer vision pipelines**, **first-principles ML algorithms**, and **upstream open-source engineering** across Python, PyTorch, and Go — shipping verified bug fixes, numerical precision improvements, 3D vision workflows, and production tooling.
 
@@ -16,7 +19,7 @@ Computer Science engineer focused on **computer vision pipelines**, **first-prin
 
 ### Core Focus
 
-- **Computer Vision & Spatial Geometry** — Instance segmentation, depth back-projection, non-maximum suppression, tiled inference/training pipelines, and geometric tensor augmentations.
+- **Computer Vision & Spatial Geometry** — Instance segmentation, depth back-projection, non-maximum suppression, tiled training/inference pipelines, and geometric tensor augmentations.
 - **ML & Routing Systems** — Implementing neural networks and classical ML from first principles (`mymllib`), alongside multi-objective VRP & traffic simulation systems (`AeroRoute-Studio`).
 - **Upstream Open Source** — Delivering tested, CI-verified contributions with clean typing, regression tests, and reproducible engineering standards.
 
@@ -55,11 +58,31 @@ Computer Science engineer focused on **computer vision pipelines**, **first-prin
 
 ---
 
-### Technical Stack
+### Tech Stack
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| **ML & Computer Vision** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Ultralytics](https://img.shields.io/badge/Ultralytics-111F68?style=flat-square&logo=yolo&logoColor=white) ![OR-Tools](https://img.shields.io/badge/OR--Tools%20%2F%20PyVRP-1E293B?style=flat-square) |
-| **Backend, Maps & Infra** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![MapLibre GL](https://img.shields.io/badge/MapLibre%20GL-396CB2?style=flat-square) ![Makefile](https://img.shields.io/badge/Make-427819?style=flat-square&logo=cmake&logoColor=white) |
-| **Testing & Quality** | ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=flat-square&logo=ruff&logoColor=black) ![Mypy](https://img.shields.io/badge/Mypy-2A6DB2?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) |
+| **ML & Computer Vision** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Ultralytics](https://img.shields.io/badge/Ultralytics-111F68?style=for-the-badge&logo=yolo&logoColor=white) ![OR-Tools & PyVRP](https://img.shields.io/badge/OR--Tools%20%2F%20PyVRP-1E293B?style=for-the-badge) |
+| **Backend, Maps & Infra** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![MapLibre GL](https://img.shields.io/badge/MapLibre%20GL-396CB2?style=for-the-badge) ![Make](https://img.shields.io/badge/Make-427819?style=for-the-badge&logo=cmake&logoColor=white) |
+| **Testing & Quality** | ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Ruff](https://img.shields.io/badge/Ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black) ![Mypy](https://img.shields.io/badge/Mypy-2A6DB2?style=for-the-badge) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) |
+
+---
+
+### GitHub Analytics & Contributor Impact
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=nirlep1204&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&hide_rank=true" alt="GitHub Stats" height="175" />
+  <img src="https://streak-stats.demolab.com/?user=nirlep1204&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="175" />
+</p>
+
+<p align="center">
+  <img src="https://github-contributor-stats.vercel.app/api?username=nirlep1204&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" alt="Top Contributed Repositories" height="190" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=nirlep1204&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Most Used Languages" height="190" />
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote" />
+</p>
+
+<!-- Built with live widgets from GPRM (https://gprm.itsvg.in) -->
