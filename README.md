@@ -1,21 +1,11 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=nirlep1204&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/hero?username=nirlep1204&theme=github-dark&mode=dark" width="100%" alt="Nirlep Makwana — GitHub Profile Hero" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img src="assets/hero-dark.svg" width="100%" alt="Nirlep Makwana — Machine Learning Systems, Computer Vision & Open-Source Engineering" />
   </picture>
 </p>
 
-<p align="center">
-  <b>Machine Learning Systems · Computer Vision · Open-Source Engineering</b>
-</p>
-
-Computer Science engineer building **computer vision pipelines**, **first-principles ML & routing systems**, and **tested upstream open-source contributions** across Python, PyTorch, and Go.
-
-- **Computer Vision & Spatial Geometry** — Instance segmentation, depth back-projection, non-maximum suppression, tiled training workflows, and geometric tensor augmentations.
-- **ML & Combinatorial Routing** — Neural networks and classical ML implemented from scratch in NumPy (`mymllib`), alongside multi-objective VRP & traffic simulation (`AeroRoute-Studio`).
-- **Engineering Standards** — Reproducible experiments, strict typing (`Mypy`), automated linting (`Ruff`), and comprehensive `pytest` coverage.
-
----
+<br/>
 
 ### Open Source Contributions
 
@@ -41,32 +31,25 @@ Computer Science engineer building **computer vision pipelines**, **first-princi
 
 ---
 
-### Featured Projects & Stack
-
-- [**AeroRoute-Studio**](https://github.com/nirlep1204/AeroRoute-Studio) — Interactive multi-objective pathfinding, SOTA Vehicle Routing (**PyVRP** & **OR-Tools**) benchmarking, dynamic obstacle simulation, and MapLibre GL dispatch workbench (`Python` · `FastAPI` · `JavaScript` · `Docker` · `Ruff` · `Mypy`).
-- [**mymllib**](https://github.com/nirlep1204/mymllib) — Machine learning library built from scratch in Python & NumPy with neural networks, classical ML, preprocessing, cross-validation, and ensembles (`Python` · `NumPy` · `pytest` · `GitHub Actions`).
+### Featured Projects
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=nirlep1204&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/projects?username=nirlep1204&theme=github-dark&mode=dark" width="100%" alt="Featured GitHub Projects" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg" />
+    <img src="assets/projects-dark.svg" width="100%" alt="Featured Projects: AeroRoute-Studio and mymllib" />
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=nirlep1204&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stack?username=nirlep1204&theme=github-dark&mode=dark" width="100%" alt="Language Stack" />
-  </picture>
-</p>
+- [**AeroRoute-Studio**](https://github.com/nirlep1204/AeroRoute-Studio) — Interactive multi-objective pathfinding, SOTA Vehicle Routing (**PyVRP** & **OR-Tools**) benchmarking, dynamic obstacle simulation, and MapLibre GL urban dispatch workbench.
+- [**mymllib**](https://github.com/nirlep1204/mymllib) — Machine learning library built from scratch in Python & NumPy with neural networks, classical algorithms, preprocessing, cross-validation, and ensembles.
 
 ---
 
-### Activity
+### Technical Stack
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=nirlep1204&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/heatmap?username=nirlep1204&theme=github-dark&mode=dark" width="100%" alt="Contribution Activity Heatmap" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+    <img src="assets/stack-dark.svg" width="100%" alt="Verified Technical Stack" />
   </picture>
 </p>
