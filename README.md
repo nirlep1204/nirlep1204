@@ -39,7 +39,7 @@ Computer Science engineer focused on **computer vision pipelines**, **first-prin
 | Repository | PR | Summary | Status |
 | :--- | :--- | :--- | :--- |
 | **kornia/kornia** | [**#7028**](https://github.com/kornia/kornia/pull/7028) | `feat(augmentation): add RandomGridDistortion (#6782)` — PyTorch geometric grid-distortion augmentation with coordinate inverse transform and mask support | `Open` |
-| **roboflow/supervision** | [**#3174**](https://github.com/roboflow/supervision/pull/3174) | `feat(detection): add TrainingSlicer for tiled training data generation` — Configurable tile slicing, edge-tile alignment, and clipped label remapping | `Open` |
+| **roboflow/supervision** | [**#3210**](https://github.com/roboflow/supervision/pull/3210) | `fix(detection): validate DetectionsSmoother length and align class_id/data keys on merge` — Early window validation and heterogeneous track alignment | `Open` |
 | **EleutherAI/lm-evaluation-harness** | [**#4695**](https://github.com/EleutherAI/lm-evaluation-harness/pull/4695) | `fix(hf): detect generate_until auto batch size using request lengths` — Accurate OOM batch-size probing for Hugging Face generation evaluation | `Open` |
 
 </details>
