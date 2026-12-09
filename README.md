@@ -6,7 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-@nirlep1204-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nirlep1204)
 ![Location](https://img.shields.io/badge/India-0F172A?style=flat-square&logoColor=white)
-![Merged OSS PRs](https://img.shields.io/badge/Merged%20Upstream%20PRs-4-2EA44F?style=flat-square&logo=git&logoColor=white)
+![Merged OSS PRs](https://img.shields.io/badge/Merged%20Upstream%20PRs-5-2EA44F?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
@@ -28,6 +28,7 @@ Computer Science engineer focused on **computer vision pipelines**, **first-prin
 
 | Repository | PR | Area | Summary | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **roboflow/supervision** | [**#3210**](https://github.com/roboflow/supervision/pull/3210) | Detection / Tracking | Added `DetectionsSmoother` window-length validation and aligned heterogeneous `class_id` and `data` keys when merging detections | `Merged` |
 | **ultralytics/ultralytics** | [**#27623**](https://github.com/ultralytics/ultralytics/pull/27623) | 3D Vision / Docs | Added camera-frame 3D `(X, Y, Z)` back-projection and visible extent estimation combining depth maps, instance segmentation masks, calibrated intrinsics, and 5th–95th percentile depth filtering | `Merged` |
 | **roboflow/supervision** | [**#3098**](https://github.com/roboflow/supervision/pull/3098) | Detection / NMS | Fixed Gaussian Soft-NMS candidate ordering to dynamically re-select the highest current decayed score at each suppression step | `Merged · v0.33.0` |
 | **BaaRai/ARTEX** | [**#820**](https://github.com/BaaRai/ARTEX/pull/820) | Containers / CLI | Updated the Docker upgrade workflow to recreate `artex-runner` alongside `artex` during container updates | `Merged` |
@@ -38,8 +39,8 @@ Computer Science engineer focused on **computer vision pipelines**, **first-prin
 
 | Repository | PR | Summary | Status |
 | :--- | :--- | :--- | :--- |
+| **ultralytics/ultralytics** | [**#27654**](https://github.com/ultralytics/ultralytics/pull/27654) | `Fix ValueError when saving empty crop in save_one_box` — Guarded empty-crop disk writes when `crop.size == 0` with regression tests | `Open` |
 | **kornia/kornia** | [**#7028**](https://github.com/kornia/kornia/pull/7028) | `feat(augmentation): add RandomGridDistortion (#6782)` — PyTorch geometric grid-distortion augmentation with coordinate inverse transform and mask support | `Open` |
-| **roboflow/supervision** | [**#3210**](https://github.com/roboflow/supervision/pull/3210) | `fix(detection): validate DetectionsSmoother length and align class_id/data keys on merge` — Early window validation and heterogeneous track alignment | `Open` |
 | **EleutherAI/lm-evaluation-harness** | [**#4695**](https://github.com/EleutherAI/lm-evaluation-harness/pull/4695) | `fix(hf): detect generate_until auto batch size using request lengths` — Accurate OOM batch-size probing for Hugging Face generation evaluation | `Open` |
 
 </details>
