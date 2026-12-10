@@ -28,7 +28,7 @@ Computer Science engineer focused on **computer vision pipelines**, **first-prin
 
 | Repository | PR | Area | Summary | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **roboflow/supervision** | [**#3210**](https://github.com/roboflow/supervision/pull/3210) | Detection / Tracking | Added `DetectionsSmoother` window-length validation and aligned heterogeneous `class_id` and `data` keys when merging detections | `Merged` |
+| **roboflow/supervision** | [**#3210**](https://github.com/roboflow/supervision/pull/3210) | Detection / Tracking | Added `DetectionsSmoother` window-length validation and aligned heterogeneous `class_id` and `data` keys when merging detections | `Merged · v0.33.2` |
 | **ultralytics/ultralytics** | [**#27623**](https://github.com/ultralytics/ultralytics/pull/27623) | 3D Vision / Docs | Added camera-frame 3D `(X, Y, Z)` back-projection and visible extent estimation combining depth maps, instance segmentation masks, calibrated intrinsics, and 5th–95th percentile depth filtering | `Merged` |
 | **roboflow/supervision** | [**#3098**](https://github.com/roboflow/supervision/pull/3098) | Detection / NMS | Fixed Gaussian Soft-NMS candidate ordering to dynamically re-select the highest current decayed score at each suppression step | `Merged · v0.33.0` |
 | **BaaRai/ARTEX** | [**#820**](https://github.com/BaaRai/ARTEX/pull/820) | Containers / CLI | Updated the Docker upgrade workflow to recreate `artex-runner` alongside `artex` during container updates | `Merged` |
