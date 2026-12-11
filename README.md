@@ -52,6 +52,7 @@ Computer Science engineer focused on **computer vision pipelines**, **first-prin
 | Project | Overview | Architecture & Stack |
 | :--- | :--- | :--- |
 | [**AeroRoute-Studio**](https://github.com/nirlep1204/AeroRoute-Studio) | Interactive multi-objective pathfinding, SOTA Vehicle Routing (**PyVRP** & **OR-Tools**) benchmarking, dynamic traffic/obstacle simulation, and City Map Builder | `Python` · `FastAPI` · `JavaScript` · `MapLibre GL` · `Docker` · `Ruff` · `Mypy` |
+| [**cielab-attention-colorization**](https://github.com/nirlep1204/cielab-attention-colorization) | Controlled CIE L\*a\*b\* deep image colorization research pipeline on COCO 2017 — Attention U-Net with differential ResNet50 fine-tuning, Spectral-Normalized Hinge PatchGAN diagnostics, PixelShuffle/NoGAN/DDColor ablations, and Clean-FID, LPIPS & ΔE2000 benchmarking | `Python` · `PyTorch` · `CUDA AMP` · `Clean-FID` · `LPIPS` · `unittest` · `GitHub Actions` |
 | [**mymllib**](https://github.com/nirlep1204/mymllib) | Machine learning library implemented from scratch without high-level ML frameworks — custom neural networks, classical algorithms, preprocessing, cross-validation, and ensemble methods | `Python` · `NumPy` · `pytest` · `GitHub Actions` |
 
 ---
