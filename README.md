@@ -35,11 +35,10 @@ Computer Science engineer focused on **computer vision pipelines**, **first-prin
 | **BaaRai/ARTEX** | [**#536**](https://github.com/BaaRai/ARTEX/pull/536) | Go / Observability | Migrated server management and control logging from `log.Printf` to structured `log/slog` logging | `Merged` |
 
 <details>
-<summary><strong>Active Upstream PRs Under Review</strong> (3 open)</summary>
+<summary><strong>Active Upstream PRs Under Review</strong> (2 open)</summary>
 
 | Repository | PR | Summary | Status |
 | :--- | :--- | :--- | :--- |
-| **ultralytics/ultralytics** | [**#27654**](https://github.com/ultralytics/ultralytics/pull/27654) | `Fix ValueError when saving empty crop in save_one_box` — Guarded empty-crop disk writes when `crop.size == 0` with regression tests | `Open` |
 | **kornia/kornia** | [**#7028**](https://github.com/kornia/kornia/pull/7028) | `feat(augmentation): add RandomGridDistortion (#6782)` — PyTorch geometric grid-distortion augmentation with coordinate inverse transform and mask support | `Open` |
 | **EleutherAI/lm-evaluation-harness** | [**#4695**](https://github.com/EleutherAI/lm-evaluation-harness/pull/4695) | `fix(hf): detect generate_until auto batch size using request lengths` — Accurate OOM batch-size probing for Hugging Face generation evaluation | `Open` |
 
