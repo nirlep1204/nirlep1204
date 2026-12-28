@@ -6,18 +6,18 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-@nirlep1204-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nirlep1204)
 ![Location](https://img.shields.io/badge/India-0F172A?style=flat-square&logoColor=white)
-![Merged OSS PRs](https://img.shields.io/badge/Merged%20Upstream%20PRs-5-2EA44F?style=flat-square&logo=git&logoColor=white)
+![Merged Upstream PRs](https://img.shields.io/badge/Merged%20Upstream%20PRs-6-2EA44F?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
-Computer Science engineer focused on **computer vision pipelines**, **first-principles ML algorithms**, and **upstream open-source engineering** across Python, PyTorch, and Go — shipping verified bug fixes, numerical precision improvements, 3D vision workflows, and production tooling.
+Computer Science engineer focused on **computer vision pipelines**, **LLM inference & evaluation tooling**, **first-principles ML algorithms**, and **upstream open-source engineering** across Python, PyTorch, and Go — shipping verified bug fixes, numerical precision improvements, 3D vision workflows, and production tooling.
 
 ---
 
 ### Core Focus
 
 - **Computer Vision & Spatial Geometry** — Instance segmentation, depth back-projection, non-maximum suppression, tiled inference/training pipelines, and geometric tensor augmentations.
-- **ML & Routing Systems** — Implementing neural networks and classical ML from first principles (`mymllib`), alongside multi-objective VRP & traffic simulation systems (`AeroRoute-Studio`).
+- **LLM Serving & ML Systems** — Streaming tool-call parsing and auto batch-size probing (`vLLM`, `lm-evaluation-harness`), classical ML & neural networks from scratch (`mymllib`), and multi-objective VRP & traffic simulation (`AeroRoute-Studio`).
 - **Upstream Open Source** — Delivering tested, CI-verified contributions with clean typing, regression tests, and reproducible engineering standards.
 
 ---
@@ -28,6 +28,7 @@ Computer Science engineer focused on **computer vision pipelines**, **first-prin
 
 | Repository | PR | Area | Summary | Status |
 | :--- | :--- | :--- | :--- | :--- |
+| **kornia/kornia** | [**#7028**](https://github.com/kornia/kornia/pull/7028) | Augmentation / Geometry | Added `RandomGridDistortion` (`#6782`) PyTorch geometric grid-distortion augmentation with coordinate inverse transform, mask support, and `torch.compile` compatibility | `Merged` |
 | **roboflow/supervision** | [**#3210**](https://github.com/roboflow/supervision/pull/3210) | Detection / Tracking | Added `DetectionsSmoother` window-length validation and aligned heterogeneous `class_id` and `data` keys when merging detections | `Merged · v0.33.2` |
 | **ultralytics/ultralytics** | [**#27623**](https://github.com/ultralytics/ultralytics/pull/27623) | 3D Vision / Docs | Added camera-frame 3D `(X, Y, Z)` back-projection and visible extent estimation combining depth maps, instance segmentation masks, calibrated intrinsics, and 5th–95th percentile depth filtering | `Merged` |
 | **roboflow/supervision** | [**#3098**](https://github.com/roboflow/supervision/pull/3098) | Detection / NMS | Fixed Gaussian Soft-NMS candidate ordering to dynamically re-select the highest current decayed score at each suppression step | `Merged · v0.33.0` |
@@ -39,7 +40,7 @@ Computer Science engineer focused on **computer vision pipelines**, **first-prin
 
 | Repository | PR | Summary | Status |
 | :--- | :--- | :--- | :--- |
-| **kornia/kornia** | [**#7028**](https://github.com/kornia/kornia/pull/7028) | `feat(augmentation): add RandomGridDistortion (#6782)` — PyTorch geometric grid-distortion augmentation with coordinate inverse transform and mask support | `Open` |
+| **vllm-project/vllm** | [**#75347**](https://github.com/vllm-project/vllm/pull/75347) | `[Tool Parser] Fix split delimiter buffering in GigaChat3 streaming parser` — Safely buffer partial tool-call delimiters across streamed token chunks | `Open` |
 | **EleutherAI/lm-evaluation-harness** | [**#4695**](https://github.com/EleutherAI/lm-evaluation-harness/pull/4695) | `fix(hf): detect generate_until auto batch size using request lengths` — Accurate OOM batch-size probing for Hugging Face generation evaluation | `Open` |
 
 </details>
@@ -50,7 +51,7 @@ Computer Science engineer focused on **computer vision pipelines**, **first-prin
 
 | Project | Overview | Architecture & Stack |
 | :--- | :--- | :--- |
-| [**AeroRoute-Studio**](https://github.com/nirlep1204/AeroRoute-Studio) | Interactive multi-objective pathfinding, SOTA Vehicle Routing (**PyVRP** & **OR-Tools**) benchmarking, dynamic traffic/obstacle simulation, and City Map Builder | `Python` · `FastAPI` · `JavaScript` · `MapLibre GL` · `Docker` · `Ruff` · `Mypy` |
+| [**AeroRoute-Studio**](https://github.com/nirlep1204/AeroRoute-Studio) | Interactive multi-objective pathfinding, SOTA Vehicle Routing (**ALNS**, **PyVRP** & **OR-Tools**) with capability compatibility gating & independent validation, mileage-based fleet costing, dynamic traffic simulation, and Custom Map Builder | `Python` · `FastAPI` · `JavaScript` · `MapLibre GL` · `Docker` · `Ruff` · `Mypy` |
 | [**cielab-attention-colorization**](https://github.com/nirlep1204/cielab-attention-colorization) | Controlled CIE L\*a\*b\* deep image colorization research pipeline on COCO 2017 — Attention U-Net with differential ResNet50 fine-tuning, Spectral-Normalized Hinge PatchGAN diagnostics, PixelShuffle/NoGAN/DDColor ablations, and Clean-FID, LPIPS & ΔE2000 benchmarking | `Python` · `PyTorch` · `CUDA AMP` · `Clean-FID` · `LPIPS` · `unittest` · `GitHub Actions` |
 | [**mymllib**](https://github.com/nirlep1204/mymllib) | Machine learning library implemented from scratch without high-level ML frameworks — custom neural networks, classical algorithms, preprocessing, cross-validation, and ensemble methods | `Python` · `NumPy` · `pytest` · `GitHub Actions` |
 
