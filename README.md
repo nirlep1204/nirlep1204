@@ -18,7 +18,6 @@
 
 - 🛠️ Focused on **Computer Vision**, **LLM Inference &amp; Evaluation Systems**, **Vehicle Routing**, and **First-Principles ML** across Python, PyTorch, FastAPI, and Go
 - 🌐 **7 Merged Upstream PRs** across **Kornia**, **Roboflow Supervision**, **Ultralytics**, and **BaaRai ARTEX**, with active reviews in **Supervision** and **vLLM**
-- 🏆 **Finalist** – Fugacity Machine Learning Hackathon, IIT Kharagpur
 - 📫 Reach me at **nirlep1204@gmail.com**
 
 ---
@@ -113,4 +112,4 @@
 
 ---
 
-<p align="center"><i>Always building. Open to internships and open-source collaboration.</i></p>
+<p align="center"><i>Always building and contributing to open source.</i></p>
