@@ -3,26 +3,23 @@
 <h1 align="center">Hi, I'm Nirlep Makwana 👋</h1>
 
 <p align="center">
-  <b>B.Tech AI &amp; ML Student at Nirma University · Computer Vision &amp; ML Systems Engineer</b><br>
+  <b>Machine Learning Systems · Computer Vision · Open-Source Engineering</b><br>
   I build computer vision pipelines, from-scratch ML tooling, and optimization studios — and ship tested fixes to upstream open-source libraries.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nirlep-makwana-99281b322/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:nirlep1204@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Merged_Upstream_PRs-7-2EA44F?logo=git&logoColor=white" alt="Merged Upstream PRs: 7">
-  <img src="https://komarev.com/ghpvc/?username=nirlep1204&color=38bdf8&style=flat" alt="Profile views">
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
 
-- 🎓 Studying **B.Tech in Artificial Intelligence &amp; Machine Learning** at **Nirma University** (3rd Year)
 - 🛠️ Focused on **Computer Vision**, **LLM Inference &amp; Evaluation Systems**, **Vehicle Routing**, and **First-Principles ML** across Python, PyTorch, FastAPI, and Go
 - 🌐 **7 Merged Upstream PRs** across **Kornia**, **Roboflow Supervision**, **Ultralytics**, and **BaaRai ARTEX**, with active reviews in **Supervision** and **vLLM**
 - 🏆 **Finalist** – Fugacity Machine Learning Hackathon, IIT Kharagpur
-- 📫 Reach me at **nirlep1204@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/nirlep-makwana-99281b322/)
+- 📫 Reach me at **nirlep1204@gmail.com**
 
 ---
 
