@@ -104,11 +104,14 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="175" src="assets/github-stats.svg?h=b5fce419" alt="Nirlep Makwana's GitHub stats: stars earned, commits, pull requests, issues and public repositories">
-  <img height="175" src="assets/top-langs.svg?h=5d39e90f" alt="Most used languages across Nirlep Makwana's public repositories">
+  <img height="175" src="assets/github-stats.svg?h=5e2fdfc4" alt="Nirlep Makwana's GitHub stats: stars earned, commits, pull requests, issues and public repositories">
+  <img height="175" src="assets/top-langs.svg?h=cf37c255" alt="Most used languages across Nirlep Makwana's public repositories">
 </p>
 
 <!-- streak-card:start -->
+<p align="center">
+  <img height="175" src="assets/streak.svg?h=36c853f2" alt="Contribution streak: total contributions, current streak and longest streak">
+</p>
 <!-- streak-card:end -->
 
 ---
