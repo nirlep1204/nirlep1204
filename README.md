@@ -16,8 +16,8 @@
 
 ## 🧑‍💻 About Me
 
-- 🛠️ Focused on **Computer Vision**, **LLM Inference &amp; Evaluation Systems**, **Vehicle Routing**, and **First-Principles ML** across Python, PyTorch, FastAPI, and Go
-- 🌐 **7 Merged Upstream PRs** across **Kornia**, **Roboflow Supervision**, **Ultralytics**, and **BaaRai ARTEX**, with active reviews in **Supervision** and **vLLM**
+- 🛠️ Focused on **Computer Vision**, **LLM Inference &amp; Evaluation Systems**, **AI Agent Tooling**, **Vehicle Routing**, and **First-Principles ML** across Python, PyTorch, FastAPI, TypeScript, and Go
+- 🌐 **7 Merged Upstream PRs** across **Kornia**, **Roboflow Supervision**, **Ultralytics**, and **BaaRai ARTEX**, with active contributions in **Supervision**, **vLLM**, **Hugging Face Diffusers**, and **OpenCode**
 - 📫 Reach me at **nirlep1204@gmail.com**
 
 ---
@@ -29,6 +29,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
@@ -86,12 +87,26 @@
 | **BaaRai/ARTEX** | [**#536**](https://github.com/BaaRai/ARTEX/pull/536) | Go / Observability | Migrated server control logging from `log.Printf` to structured `log/slog` | `Merged` |
 
 <details>
-<summary><strong>Active Upstream PRs Under Review</strong> (2 open)</summary>
+<summary><strong>Active Upstream PRs Under Review</strong> (4 open)</summary>
 
 | Repository | PR | Summary | Status |
 |---|---|---|---|
 | **roboflow/supervision** | [**#3530**](https://github.com/roboflow/supervision/pull/3530) | `fix(key_points): return empty KeyPoints when Ultralytics keypoints is None` — Safely return `KeyPoints.empty()` instead of raising `AttributeError` | `Open · CI Passing` |
 | **vllm-project/vllm** | [**#75347**](https://github.com/vllm-project/vllm/pull/75347) | `[Tool Parser] Fix split delimiter buffering in GigaChat3 streaming parser` — Buffer held partial tool-call prefixes across streamed token chunks | `Open` |
+| **huggingface/diffusers** | [**#15781**](https://github.com/huggingface/diffusers/pull/15781) | `fix(serve): persist generation expiry and prune expired outputs in background` — Persist expiry timestamps and run background output cleanup in `diffusers serve` | `Open` |
+| **anomalyco/opencode** | [**#78024**](https://github.com/anomalyco/opencode/pull/78024) | `feat(core): revoke MCP OAuth tokens on logout` — Revoke remote OAuth tokens via RFC 7009 before removing local MCP credentials | `Open` |
+
+</details>
+
+<details>
+<summary><strong>Verified Upstream Bug Reports</strong> (4 open)</summary>
+
+| Repository | Issue | Summary | Status |
+|---|---|---|---|
+| **kornia/kornia** | [**#7284**](https://github.com/kornia/kornia/issues/7284) | `[Bug]: EfficientLoFTR.forward crashes on empty batch (B = 0)` | `Open` |
+| **kornia/kornia** | [**#7285**](https://github.com/kornia/kornia/issues/7285) | `[Bug]: SOLD2 WunschLineMatcher ranks -1 / invalid candidates above +1 matches via 0/0 NaN and crashes on N=0` | `Open` |
+| **roboflow/supervision** | [**#3592**](https://github.com/roboflow/supervision/issues/3592) | `[Bug]: TraceAnnotator.annotate crashes on None or NaN tracker_id (and corrupts Trace.tracker_id with INT64_MIN)` | `Open` |
+| **roboflow/supervision** | [**#3593**](https://github.com/roboflow/supervision/issues/3593) | `[Bug]: PolygonZone.__init__ raises ValueError for off-screen polygons with x_max <= -3 or y_max <= -3` | `Open` |
 
 </details>
 
